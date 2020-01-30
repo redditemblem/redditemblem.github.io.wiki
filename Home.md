@@ -11,4 +11,4 @@ Individual maps allowed for UI customization on a team-by-team basis, but they a
 
 ## Get Started
 
-This wiki is designed to guide you through setting up your team's Google Sheets workbook to be compatible with the Reddit Emblem Maps web application. It is recommended that you start with the [Units]() page.
+This wiki is designed to guide you through setting up your team's Google Sheets workbook to be compatible with the Reddit Emblem Maps web application. It is recommended that you start with the [Units](https://github.com/redditemblem/redditemblem.github.io/wiki/Units) page.

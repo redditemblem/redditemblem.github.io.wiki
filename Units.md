@@ -1,4 +1,16 @@
 # Units
+### Table of Contents
+* [Required Fields](#Required-Fields)
+  * [Name](#Name)
+  * [Sprite URL](#Sprite-URL)
+  * [Class](#Class)
+  * [Coordinates](#Coordinates)
+  * [Experience](#Experience)
+  * [Affiliation](#Affiliation)
+  * [Stat(s)](#Stats)
+* [Optional Fields](#Optional-Fields)
+  * [Description](#Description)
+  * [Has Moved](#Has-Moved)
 
 ### Required Fields
 #### Name
@@ -28,6 +40,11 @@ _Accepted Values: number_
 _Accepted Values: text_
 
 The group that a unit belongs to. (Ex. Heroes/Villains/Allies) Must match a value in the [Name field of the Affiliations sheet].
+
+#### Stat(s)
+_Accepted Values: number_
+
+The stat values for the unit. (Ex. Str/Mag/Spd) Can be mapped to multiple cells. Non-standard values are supported for unique systems.
 
 ### Optional Fields
 

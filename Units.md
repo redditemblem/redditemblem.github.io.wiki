@@ -1,4 +1,3 @@
-# Units
 ### Table of Contents
 * [Required Fields](#Required-Fields)
   * [Name](#Name)

@@ -1,58 +1,74 @@
 ### Table of Contents
 * [Required Fields](#Required-Fields)
   * [Name](#Name)
-  * [Sprite URL](#Sprite-URL)
+  * [Sprite](#Sprite)
   * [Class](#Class)
   * [Coordinates](#Coordinates)
   * [Experience](#Experience)
   * [Affiliation](#Affiliation)
-  * [Stat(s)](#Stats)
+  * [Base Stat(s)](#Base-Stats)
 * [Optional Fields](#Optional-Fields)
   * [Description](#Description)
   * [Has Moved](#Has-Moved)
 
-### Required Fields
-#### Name
-_Accepted Values: text_
+## Required Fields
+### Name
+|   |   |
+|---|---|
+| **Accepted Values** | text |
+| **Description** | The name of the unit. |
 
-The name of the unit.
+### Sprite
+|   |   |
+|---|---|
+| **Accepted Values** | image URL (ex. https://www.example.com/sprite.png) |
+| **Description** | The full URL of the unit's map sprite. |
+| **Notes** | All major image formats are supported (JPEG, PNG, GIF). |
+ 
+### Class
+|   |   |
+|---|---|
+| **Accepted Values** | text |
+| **Description** | The name of the unit's class. |
+| **Requirements** | Must match a value in the [Name field of the Classes sheet]. |
 
-#### Sprite URL
-_Accepted Values: image URL (ex. https://www.example.com/sprite.png)_
+### Coordinates
+|   |   |
+|---|---|
+| **Accepted Values** | blank _OR_ <x,y> formatted coordinate pair|
+| **Description** | The <x,y> location the unit will be rendered on the map. If left blank, the unit will not be rendered. |
 
-The full URL of the unit's map sprite. All major image formats are supported (JPEG, PNG, GIF).
+### Experience
+|   |   |
+|---|---|
+| **Accepted Values** | number |
+| **Description** |  |
 
-#### Class
-_Accepted Values: text_
+### Affiliation
+|   |   |
+|---|---|
+| **Accepted Values** | text |
+| **Description** | The group that a unit belongs to. (Ex. Heroes/Villains/Allies) |
+| **Requirements** | Must match a value in the [Name field of the Affiliations sheet]. |
 
-The name of the unit's class. Must match a value in the [Name field of the Classes sheet].
+### Base Stat(s)
+|   |   |
+|---|---|
+| **Accepted Values** | number |
+| **Description** | The base stat values for the unit (Ex. Str/Mag/Spd) _excluding_ all modifiers from skills, weapons, buffs, etc. |
+| **Notes** | Can be mapped to multiple cells. Non-standard values are supported for unique systems. |
 
-#### Coordinates
-_Accepted Values: blank, <x,y> formatted coordinate pair_
+## Optional Fields
 
-The <x,y> location the unit will be rendered on the map. If left blank, the unit will not be rendered.
+### Description
+|   |   |
+|---|---|
+| **Accepted Values** | text |
+| **Description** | Any text information about a unit you wish to have displayed, like a short backstory or personality snippet. |
+| **Notes** | Can be mapped to multiple cells. |
 
-#### Experience
-_Accepted Values: number_
-
-#### Affiliation
-_Accepted Values: text_
-
-The group that a unit belongs to. (Ex. Heroes/Villains/Allies) Must match a value in the [Name field of the Affiliations sheet].
-
-#### Stat(s)
-_Accepted Values: number_
-
-The stat values for the unit. (Ex. Str/Mag/Spd) Can be mapped to multiple cells. Non-standard values are supported for unique systems.
-
-### Optional Fields
-
-#### Description
-_Accepted Values: text_
-
-Any text information about a unit you wish to have displayed. (Ex. short backstory or personality snippets) Can be mapped to multiple cells.
-
-#### Has Moved
-_Accepted Values: "No", "Yes"_
-
-When "No", the unit will display as normal on the map. When "Yes", the unit will be rendered in grayscale. Useful for tracking which turns have been processed.
+### Has Moved
+|   |   |
+|---|---|
+| **Accepted Values** | "No", "Yes" |
+| **Description** | When "No", the unit will display as normal on the map. When "Yes", the unit will be rendered in grayscale. |

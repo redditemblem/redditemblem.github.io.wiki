@@ -56,7 +56,7 @@
 |---|---|
 | **Accepted Values** | number |
 | **Description** | The base stat values for the unit (Ex. Str/Mag/Spd) _excluding_ all modifiers from skills, weapons, buffs, etc. |
-| **Notes** | Can be mapped to multiple cells. Non-standard values are supported for unique systems. |
+| **Notes** | One cell per each system stat required. Non-standard values are supported for unique systems. |
 
 ## Optional Fields
 

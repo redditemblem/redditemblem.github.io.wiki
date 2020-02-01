@@ -1,3 +1,5 @@
+[[ Example Team "Characters" sheet ]](https://docs.google.com/spreadsheets/d/10OGJGY4RcLemNcdoGVTrwoc6qJQyv5ONMK09VUyFptc/edit#gid=0)
+
 ### Table of Contents
 * [Required Fields](#Required-Fields)
   * [Name](#Name)

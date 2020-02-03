@@ -16,5 +16,5 @@ The original map was not built with expansion in mind and had to have large chun
 ##### Universal Interface
 Individual maps allowed for UI customization on a team-by-team basis, but they also meant that bug fixes didn't carry across. Having a universal interface allows all teams to receive updates simultaneously. Plus, like every worthwhile website, it has a dark mode!
 
-#### Error Messages
+##### Error Messages
 The feature that nobody asked for, but everyone wanted. The API returns meaningful error messages to help you debug your sheets.

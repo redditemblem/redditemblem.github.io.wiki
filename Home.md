@@ -1,11 +1,11 @@
 # Reddit Emblem Maps v2
 [[ Reddit Emblem Maps website]](https://redditemblem.github.io/)
 [[ Reddit Emblem API repository ]](https://github.com/redditemblem/RedditEmblemAPI)
-[[ Google Sheets example team ]](https://docs.google.com/spreadsheets/d/10OGJGY4RcLemNcdoGVTrwoc6qJQyv5ONMK09VUyFptc/)
+[[ "Team Example" Google Sheets ]](https://docs.google.com/spreadsheets/d/10OGJGY4RcLemNcdoGVTrwoc6qJQyv5ONMK09VUyFptc/)
 
 ## Get Started
 
-Welcome! This wiki is designed to assist you in setting up your team's Google Sheets workbook to be compatible with the Reddit Emblem Maps web application. For your convenience, there is an [example team workbook](https://docs.google.com/spreadsheets/d/10OGJGY4RcLemNcdoGVTrwoc6qJQyv5ONMK09VUyFptc/) to review alongside the documentation.
+Welcome! This wiki is designed to assist you in setting up your team's Google Sheets workbook to be compatible with the Reddit Emblem Maps web application. For your convenience, there is an ["Team Example" workbook](https://docs.google.com/spreadsheets/d/10OGJGY4RcLemNcdoGVTrwoc6qJQyv5ONMK09VUyFptc/) to review alongside the documentation.
 
 It is recommended that you start with the [Units](https://github.com/redditemblem/redditemblem.github.io/wiki/Units) page.
 

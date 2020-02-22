@@ -38,7 +38,7 @@
 |   |   |
 |---|---|
 | **Accepted Values** | blank _OR_ <x,y> formatted coordinate pair|
-| **Description** | The <x,y> location the unit will be rendered on the map. If left blank, the unit will not be rendered. |
+| **Description** | The <x,y> location the unit will be rendered on the map. If left blank, the unit will not be rendered on the map and marked as Hidden in the units list. |
 
 ### Experience
 |   |   |
@@ -58,7 +58,7 @@
 |---|---|
 | **Accepted Values** | number |
 | **Description** | The base stat values for the unit (Ex. Str/Mag/Spd) _excluding_ all modifiers from skills, weapons, buffs, etc. |
-| **Notes** | One cell per each system stat required. Non-standard values are supported for unique systems. |
+| **Notes** | One cell per each system stat required. Non-standard stats (Ex. Con) are supported for unique systems. |
 
 ## Optional Fields
 
